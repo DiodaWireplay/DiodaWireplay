@@ -2,6 +2,6 @@
 
 
                          " Cardz! Get your cardz here! "
-<img width="678" height="270" alt="1000015889" src="https://github.com/user-attachments/assets/cee55494-001e-4003-892b-ff9f4ba947ae" />
+<img width="678" height="99" alt="1000015889" src="https://github.com/user-attachments/assets/cee55494-001e-4003-892b-ff9f4ba947ae" />
 
 
