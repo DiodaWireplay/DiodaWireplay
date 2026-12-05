@@ -3,5 +3,5 @@
 
                          " Cardz! Get your cardz here! "
 <img width="678" height="67" alt="1000015889" src="https://github.com/user-attachments/assets/cee55494-001e-4003-892b-ff9f4ba947ae" />
-
+3 dioda zkinz but I might make more
 
